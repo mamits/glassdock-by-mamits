@@ -8,7 +8,7 @@ These are the help pages for [GlassDock by MaMITs](https://glassdock.in/), a doc
 
 This repository holds documentation. There is no source code in it.
 
-Some people look for the app as "Glass Dock", two words. GlassDock by MaMITs is not connected with Glass Dock by Nixouuu, a separate app by another developer: https://github.com/Nixouuu
+Some people look for the app as "Glass Dock", two words.
 
 Also here: [How to make Windows 11 look like a Mac (2026)](make-windows-11-look-like-a-mac.md).
 

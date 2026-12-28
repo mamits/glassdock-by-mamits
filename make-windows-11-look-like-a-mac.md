@@ -4,7 +4,7 @@ A practical guide in four parts. Part 1 uses Windows settings and installs nothi
 
 Who is writing: we're MaMITs, and GlassDock by MaMITs is our app. Read Part 4 with that in mind and test the other parts on your own machine. This repository contains help pages and no source code.
 
-A note on names. People search for our app as "Glass Dock" too, in two words. GlassDock by MaMITs is not connected with Glass Dock by Nixouuu, a separate app by another developer: https://github.com/Nixouuu
+A note on names. People search for our app as "Glass Dock" too, in two words.
 
 Facts last checked on 23 December 2026.
 
